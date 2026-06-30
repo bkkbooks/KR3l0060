@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR3l0060/v1
+canonical_location: https://kanripo.org/bkk/KR3l0060/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 高齋漫錄
+  date: '2015-08-24 23:38:59.502130'
+  source:
+    repository: kanripo
+    path: KR3l0060
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0060_000.yaml, hash: 'sha256:e7128e6471d46dc9dbc2c016e4fea31fafa927120acceae5c7e55ddafa211368'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0060_000.markers.yaml, hash: 'sha256:d933b247244723333abb1a78e9a4e7790e950e3a66abca753fd958f671c997f5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0060_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 305
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3l0060_WYG_000-3a
+    span:
+    - body
+    - 305
+    - 5687
+  label: 高齋漫録
+  type: section
+  level: 1
+hash: sha256:fbd674289a2390474ef0f75bd009a892b084cd2a0da1faa683ffc693da54fdf0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
