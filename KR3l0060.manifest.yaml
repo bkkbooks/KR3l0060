@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3l0060_000.yaml, hash: 'sha256:e7128e6471d46dc9dbc2c016e4fea31fafa927120acceae5c7e55ddafa211368'}
+  - {seq: 0, filename: KR3l0060_000.yaml, hash: 'sha256:1745429992368f124f54a68b9cc911d88f471eddc2372e22796a9ea199a95075'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0060_000.markers.yaml, hash: 'sha256:d933b247244723333abb1a78e9a4e7790e950e3a66abca753fd958f671c997f5'}
+  - {seq: 0, role: markers, filename: assets/KR3l0060_000.markers.yaml, hash: 'sha256:96a9e7f731b7d04cca06c8d4fb46fe3f07dfe4ee8850730f34a98d6df6203633'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,4 @@ table_of_contents:
   label: 高齋漫録
   type: section
   level: 1
-hash: sha256:fbd674289a2390474ef0f75bd009a892b084cd2a0da1faa683ffc693da54fdf0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:820477755589e375480af8a7553fd2ed528ae1ba5f19475d904de304d6c4c867
