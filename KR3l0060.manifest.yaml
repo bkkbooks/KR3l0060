@@ -22,7 +22,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0060_000.yaml, hash: 'sha256:4b059935a78a0637c26a0a9ff1a161cf0b92df3d716c74dcd8a9f7edeb4e1f85'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0060_000.markers.yaml, hash: 'sha256:db2daf713ddaac69c58c466f3ed127f244968bf9aeb6456f491237033303712a'}
+  - {seq: 0, role: markers, filename: assets/KR3l0060_000.markers.yaml, hash: 'sha256:5311925aab7c2acf15f6a08c4ffff34c48dc8c4d2871fc10361650c7e9f3f2f4'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,7 @@ table_of_contents:
   label: 高齋漫録
   type: section
   level: 1
-hash: sha256:587f4fea2957acc8f0a41967c0086d1fe2c415696c46a76d5c1a456fe791fe36
+hash: sha256:f036c9aeb7093db0c84a5d47ed0a7708613fddf0def7462e2f58fae40662ab6c
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0060_000-WYG.yaml, hash: 'sha256:727b8458fa9bc6c5b37b0077c3866d9394236baa58a9cf6f239495ceefbb6df2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0060_000-WYG.markers.yaml, hash: 'sha256:04a50d5ec74cef84f5998818cd4f857357a816579b789463a6e30e503cc92950'}
+  - {seq: 0, role: markers, filename: assets/KR3l0060_000-WYG.markers.yaml, hash: 'sha256:0816a84c376e106db2f32854c7da16de940ce327b2fb55e894813dcbcf600dca'}
 table_of_contents:
 - ref:
     seq: 0
@@ -41,4 +41,4 @@ table_of_contents:
   label: 高齋漫録
   type: section
   level: 1
-hash: sha256:eee148412119c9e9bf63e58a705607a85dd9100ea75b94b4db51613c70913d2b
+hash: sha256:9b32940e281298f7e98e6e63827b6eee256a873e6ca3ef536c7fc02b02aab75e
